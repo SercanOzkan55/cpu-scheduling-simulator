@@ -1,0 +1,28 @@
+# Java build outputs
+*.class
+*.jar
+*.war
+*.ear
+out/
+build/
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary render output
+deliverables/rendered_report/
+tmp_check_desktop_zip/
+
+# Submission archives are generated artifacts
+deliverables/*.zip
+
+# Python cache from report tooling
+__pycache__/
+*.pyc
